@@ -1,25 +1,19 @@
-# Photo Backup for Windows
+# HomeTools public downloads
 
-This repository hosts **compiled Windows downloads only**. Application source
-code, photos, backups, device keys and personal settings are not published here.
+Official compiled apps and signed update feeds for HomeTools.
+Application source stays in separate private repositories. This repository does
+not contain personal photos, backups, device keys or signing secrets.
 
-## Install
+## Apps
 
-1. Open this repository's **Releases** page and choose the latest release.
-2. Download `PhotoBackup-Windows-Setup-<build>.zip`.
-3. Extract the entire ZIP into a folder, then double-click `Install.cmd`.
+- [Photo Backup](apps/photo-backup/README.md) — Windows x64, stable channel.
 
-No GitHub account, access token, Flutter or Visual Studio is required.
-The installer checks the build checksum and creates a desktop shortcut.
-Early builds may show Windows reputation warnings because the app is not yet
-Authenticode-signed. Use only downloads from this official repository.
+No GitHub account or access token is required to download or update an app.
+Check the application's page for its release tags and installation instructions;
+the repository-wide “latest release” may belong to a different application.
 
-## Update
+## Multiple applications
 
-Choose **Update Windows** inside Photo Backup. The app verifies the update's
-signature and checksum before installation, and offers to restart when no backup
-is running. Pairing and destination settings are kept. Keep `Rollback.cmd` and
-the installation bundle if you want to return to the previous installed build.
-
-A version installed before public updates were enabled must be updated once
-using the setup ZIP above.
+Each application has its own ID, versioned releases and update feed. See
+[feed conventions](feeds/README.md). Only compiled releases, signed metadata and
+public documentation belong here. App source and CI publishing credentials do not.
